@@ -1,0 +1,4 @@
+public class MacC : ICheckbox
+{
+    
+}

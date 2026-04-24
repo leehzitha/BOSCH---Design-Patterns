@@ -1,0 +1,14 @@
+C:\Users\disrct\Desktop\designPatterns\Factory\bin\Debug\net9.0\Factory.exe
+C:\Users\disrct\Desktop\designPatterns\Factory\bin\Debug\net9.0\Factory.deps.json
+C:\Users\disrct\Desktop\designPatterns\Factory\bin\Debug\net9.0\Factory.runtimeconfig.json
+C:\Users\disrct\Desktop\designPatterns\Factory\bin\Debug\net9.0\Factory.dll
+C:\Users\disrct\Desktop\designPatterns\Factory\bin\Debug\net9.0\Factory.pdb
+C:\Users\disrct\Desktop\designPatterns\Factory\obj\Debug\net9.0\Factory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\disrct\Desktop\designPatterns\Factory\obj\Debug\net9.0\Factory.AssemblyInfoInputs.cache
+C:\Users\disrct\Desktop\designPatterns\Factory\obj\Debug\net9.0\Factory.AssemblyInfo.cs
+C:\Users\disrct\Desktop\designPatterns\Factory\obj\Debug\net9.0\Factory.csproj.CoreCompileInputs.cache
+C:\Users\disrct\Desktop\designPatterns\Factory\obj\Debug\net9.0\Factory.dll
+C:\Users\disrct\Desktop\designPatterns\Factory\obj\Debug\net9.0\refint\Factory.dll
+C:\Users\disrct\Desktop\designPatterns\Factory\obj\Debug\net9.0\Factory.pdb
+C:\Users\disrct\Desktop\designPatterns\Factory\obj\Debug\net9.0\Factory.genruntimeconfig.cache
+C:\Users\disrct\Desktop\designPatterns\Factory\obj\Debug\net9.0\ref\Factory.dll
